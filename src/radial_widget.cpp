@@ -11,6 +11,7 @@
 #include <QFont>
 #include <QFontDatabase>
 #include <QFontMetrics>
+#include <QIcon>
 #include <QMouseEvent>
 #include <QWheelEvent>
 #include <QPainter>
@@ -46,7 +47,8 @@ RadialWidget::RadialWidget(const CliOverrides &cli, QWidget *parent)
       m_cli(cli) {
     m_cfg = loadRadialConfig(m_cli);
 
-    setWindowTitle("Vizdial");
+    setWindowTitle(QStringLiteral("Vizdial"));
+    setWindowIcon(QIcon(QStringLiteral(":/icons/vizdial.png")));
     setWindowFlags(Qt::FramelessWindowHint | Qt::Window);
     setAttribute(Qt::WA_TranslucentBackground, true);
     setAttribute(Qt::WA_NoSystemBackground, true);

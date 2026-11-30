@@ -54,6 +54,17 @@ install(FILES data/vizdial.desktop
 install(FILES data/vizdial.svg
     DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps
 )
+install(FILES data/vizdial.png
+    DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/256x256/apps
+)
 install(FILES LICENSE
     DESTINATION ${CMAKE_INSTALL_DATADIR}/licenses/vizdial
+)
+
+# User-level launcher for local dev builds: `cmake --build build --target launcher-user`
+add_custom_target(launcher-user
+    COMMAND ${CMAKE_CURRENT_SOURCE_DIR}/scripts/install-launcher.sh --binary $<TARGET_FILE:vizdial>
+    DEPENDS vizdial
+    COMMENT "Installing Vizdial launcher for the current user"
+    VERBATIM
 )

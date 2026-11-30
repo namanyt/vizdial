@@ -1,9 +1,23 @@
 [Desktop Entry]
 Type=Application
+Version=1.0
 Name=Vizdial
+GenericName=Audio Visualizer
 Comment=Frosted radial 5-zone OpenGL audio visualizer
 Exec=vizdial
+TryExec=vizdial
 Icon=vizdial
 Terminal=false
 Categories=AudioVideo;Audio;Qt;
 Keywords=audio;visualizer;spectrum;fft;pipewire;radial;
+StartupNotify=true
+StartupWMClass=vizdial
+Actions=demo;fullscreen;
+
+[Desktop Action demo]
+Name=Launch Demo Spectrum
+Exec=vizdial --demo
+
+[Desktop Action fullscreen]
+Name=Launch Fullscreen
+Exec=vizdial --full

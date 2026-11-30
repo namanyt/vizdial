@@ -2,6 +2,8 @@
 #include "radial_widget.hpp"
 
 #include <QApplication>
+#include <QGuiApplication>
+#include <QIcon>
 #include <QSocketNotifier>
 #include <QStyleFactory>
 #include <QSurfaceFormat>
@@ -112,7 +114,12 @@ int main(int argc, char *argv[]) {
     QSurfaceFormat::setDefaultFormat(fmt);
 
     QApplication app(argc, argv);
-    app.setApplicationName("vizdial");
+    app.setApplicationName(QStringLiteral("vizdial"));
+    app.setApplicationDisplayName(QStringLiteral("Vizdial"));
+    // Qt expects the desktop file basename without the ".desktop" suffix; Wayland
+    // compositors and xdg-desktop-portal use this app_id for taskbar/icon matching.
+    QGuiApplication::setDesktopFileName(QStringLiteral("vizdial"));
+    app.setWindowIcon(QIcon(QStringLiteral(":/icons/vizdial.png")));
     if (QStyle *fusion = QStyleFactory::create(QStringLiteral("Fusion"))) {
         app.setStyle(fusion);
     }

@@ -3,4 +3,7 @@
     <file>shaders/radial.frag</file>
     <file>config/config.ini</file>
   </qresource>
+  <qresource prefix="/icons">
+    <file alias="vizdial.png">data/vizdial.png</file>
+  </qresource>
 </RCC>
