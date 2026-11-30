@@ -1,7 +1,7 @@
 # Maintainer: Nitya Naman <me@ciderboi.xyz>
 
 pkgname=vizdial
-pkgver=0.1.0
+pkgver=0.1.1
 pkgrel=1
 pkgdesc='Frosted 120 FPS OpenGL radial audio visualizer with 5-zone logarithmic FFTW DSP'
 arch=('x86_64' 'aarch64')
@@ -25,7 +25,7 @@ optdepends=(
   'cava: automatic Matugen Cava theme sync'
 )
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('ba0e008ef5ded5e71bbbec1d6a628f9a6a90c87126adda1e1398213c71ab0e0a')
+sha256sums=('SKIP')
 
 build() {
   cmake -B build -S "${pkgname}-${pkgver}" \

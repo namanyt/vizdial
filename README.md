@@ -72,7 +72,7 @@ sudo cmake --install build
 Install the prebuilt release package with `pacman`:
 
 ```bash
-sudo pacman -U https://github.com/namanyt/vizdial/releases/download/v0.1.0/vizdial-0.1.0-1-x86_64.pkg.tar.zst
+sudo pacman -U https://github.com/namanyt/vizdial/releases/download/v0.1.1/vizdial-0.1.1-1-x86_64.pkg.tar.zst
 ```
 
 Or build from source with [`packaging/arch/PKGBUILD`](packaging/arch/PKGBUILD):
