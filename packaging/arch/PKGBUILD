@@ -25,7 +25,7 @@ optdepends=(
   'cava: automatic Matugen Cava theme sync'
 )
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('57277f539c035fc665eeeaf59b45fb3c17a999fbc1b0fb836cec37688bfe4d90')
 
 build() {
   cmake -B build -S "${pkgname}-${pkgver}" \
